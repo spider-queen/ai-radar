@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.streamlit/
+ai_radar.db
+*.db
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
+
+# Conda
+env/
+conda-meta/
+
+# IDE
+.idea/
+.vscode/
